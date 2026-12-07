@@ -1,0 +1,148 @@
+
+/* ==============================
+   AUTOPRIME - STOCK MANAGEMENT
+============================== */
+
+:root {
+    --stock-dark: #17212b;
+    --stock-accent: #c69c6d;
+    --stock-bg: #f5f6f8;
+    --stock-muted: #7b8490;
+}
+
+body {
+    background-color: var(--stock-bg);
+    font-family: 'Raleway', sans-serif;
+}
+
+/* Judul halaman */
+.eyebrow {
+    color: var(--stock-accent);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* Ringkasan stok */
+.stock-summary {
+    background: #fff;
+    border-radius: 14px;
+    padding: 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 140px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+    border: 1px solid #eceef1;
+}
+
+.stock-summary p {
+    color: var(--stock-muted);
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.stock-summary h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--stock-dark);
+    margin: 0;
+}
+
+.stock-summary i {
+    font-size: 38px;
+    color: var(--stock-accent);
+}
+
+/* Panel form dan tabel */
+.stock-panel {
+    background: #fff;
+    border-radius: 14px;
+    padding: 32px;
+    border: 1px solid #eceef1;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.stock-heading-icon {
+    font-size: 30px;
+    color: var(--stock-accent);
+}
+
+/* Form */
+.stock-panel .form-label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--stock-dark);
+}
+
+.stock-panel .form-control {
+    padding: 12px 14px;
+    border-radius: 8px;
+    border: 1px solid #dfe3e8;
+    font-size: 13px;
+}
+
+.stock-panel .form-control:focus {
+    border-color: var(--stock-accent);
+    box-shadow: 0 0 0 3px rgba(198, 156, 109, 0.15);
+}
+
+/* Tombol */
+.stock-panel .btn-dark {
+    background: var(--stock-dark);
+    border-color: var(--stock-dark);
+}
+
+.stock-panel .btn-dark:hover {
+    background: #263746;
+}
+
+.stock-panel .btn-outline-dark:hover {
+    background: var(--stock-dark);
+}
+
+/* Tabel */
+.stock-panel .table {
+    font-size: 13px;
+    margin-bottom: 0;
+}
+
+.stock-panel .table thead th {
+    background: #f5f6f8;
+    color: var(--stock-dark);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 15px 12px;
+    white-space: nowrap;
+}
+
+.stock-panel .table tbody td {
+    padding: 16px 12px;
+    color: #505b66;
+}
+
+.stock-panel .table tbody tr:hover {
+    background: #fafafa;
+}
+
+/* Pesan */
+#pesan {
+    font-size: 13px;
+}
+
+/* Tampilan HP */
+@media (max-width: 768px) {
+    .stock-panel {
+        padding: 20px;
+    }
+
+    .stock-summary {
+        padding: 22px;
+    }
+
+    .stock-summary h2 {
+        font-size: 26px;
+    }
+}

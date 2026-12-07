@@ -1,0 +1,149 @@
+
+/* =====================================
+   AUTOPRIME CUSTOMER CATALOG
+===================================== */
+
+#katalog {
+    scroll-margin-top: 90px;
+}
+
+#katalog .eyebrow {
+    color: #c69c6d;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+#katalog h2 {
+    color: #17212b;
+}
+
+#cariMobil {
+    padding: 13px 16px;
+    border-radius: 8px;
+    border: 1px solid #e0e3e7;
+    font-size: 14px;
+}
+
+#cariMobil:focus {
+    border-color: #c69c6d;
+    box-shadow: 0 0 0 3px rgba(198, 156, 109, 0.15);
+}
+
+.katalog-card {
+    height: 100%;
+    background: #fff;
+    border: 1px solid #eceef1;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.katalog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.katalog-image {
+    height: 220px;
+    background: #f1f2f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.katalog-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.katalog-placeholder {
+    color: #aab0b8;
+    font-size: 48px;
+}
+
+.katalog-content {
+    padding: 22px;
+}
+
+.katalog-brand {
+    color: #c69c6d;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.katalog-name {
+    color: #17212b;
+    font-size: 19px;
+    font-weight: 700;
+    margin: 8px 0;
+}
+
+.katalog-description {
+    color: #7b8490;
+    font-size: 13px;
+    min-height: 38px;
+}
+
+.katalog-price {
+    color: #17212b;
+    font-size: 18px;
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+.katalog-stock {
+    font-size: 12px;
+    color: #6c757d;
+    margin-top: 8px;
+}
+
+.katalog-stock.available {
+    color: #198754;
+}
+
+.katalog-stock.empty {
+    color: #dc3545;
+}
+
+.katalog-button {
+    width: 100%;
+    margin-top: 16px;
+    padding: 11px;
+    border: none;
+    border-radius: 7px;
+    background: #17212b;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.katalog-button:hover {
+    background: #c69c6d;
+}
+
+.katalog-button:disabled {
+    background: #adb5bd;
+    cursor: not-allowed;
+}
+
+.katalog-empty {
+    padding: 50px 20px;
+    text-align: center;
+    color: #7b8490;
+}
+
+@media (max-width: 768px) {
+    .katalog-image {
+        height: 190px;
+    }
+
+    .katalog-content {
+        padding: 18px;
+    }
+}
